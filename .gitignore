@@ -1,0 +1,7 @@
+# Model files
+*.pkl
+models/*.pkl
+
+# Other large files
+*.csv
+data/processed/*.csv
